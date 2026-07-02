@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/mayar_booking}
+    username: ${DATABASE_USERNAME:mayar}
+    password: ${DATABASE_PASSWORD:mayar}
+  jpa:
+    hibernate:
+      ddl-auto: update
+

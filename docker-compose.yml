@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: mayar-booking-postgres
+    environment:
+      POSTGRES_DB: mayar_booking
+      POSTGRES_USER: mayar
+      POSTGRES_PASSWORD: mayar
+    ports:
+      - "5432:5432"
+    volumes:
+      - mayar-booking-data:/var/lib/postgresql/data
+
+volumes:
+  mayar-booking-data:
+
